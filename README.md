@@ -1,6 +1,6 @@
 # Jestally — Ally Without Limits
 
-> **AI4Bharat Hackathon 2026** · Indian Sign Language AI Platform · Powered by AWS
+
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-CloudFront-FF9900?style=flat&logo=amazon-aws)](https://dl1agc4y4ofy6.cloudfront.net)
 [![GitHub](https://img.shields.io/badge/GitHub-Shada0%2Fjestally-181717?style=flat&logo=github)](https://github.com/Shada0/jestally)
@@ -233,4 +233,3 @@ Works inside **Google Meet** and **Zoom**.
 
 ---
 
-*Built for AI4Bharat Hackathon 2026 · © 2026 Jestally · Powered by AWS ap-south-1*
